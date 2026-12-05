@@ -1,6 +1,7 @@
-# n8n-automation
+# n8n Google Docs & Sheets Automation
 
-Personal automation workflow built with n8n that reads write generated documents for long-form videos into a private Google Sheet and google documents.
+Personal automation tool powered by n8n that reads, creates, and updates Google Documents and Google Spreadsheets in my own Google Drive.
 
-- **Access:** Private, single-owner personal use only.
+- **Purpose:** Automate personal workflows involving document drafting, data logging, and spreadsheet synchronization.
+- **Access:** Private, single-owner personal use only. Not open to public sign-ups.
 - **Privacy Policy:** See [PRIVACY.md](./PRIVACY.md).
